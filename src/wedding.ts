@@ -1,0 +1,225 @@
+export const wedding = {
+  bride: "Aarushi",
+  groom: "Pratik",
+  year: 2027,
+  venue: "Sanjay Lawns",
+  city: "Nipani",
+  state: "Karnataka, India",
+  maps: "https://google.com/maps/place/sanjay+lawns+nipani/data=!4m2!3m1!1s0x3bc0ed004f3c03c9:0xd8d67fa0185db836?sa=X&ved=1t:242&ictx=111",
+};
+export const date = `February 18–19, ${wedding.year}`;
+export const dates = [18, 19].map((d) => `February ${d}, ${wedding.year}`);
+export const family = [
+  {
+    side: "Groom’s",
+    role: "Groom",
+    name: wedding.groom,
+    father: "Pramod Shripannavar",
+    mother: "Priya Shripannanvar",
+    phone: "9620375698",
+  },
+  {
+    side: "Bride’s",
+    role: "Bride",
+    name: wedding.bride,
+    father: "Ravindra Rangole",
+    mother: "Reshma Rangole",
+    brother: "Arkh Rangole",
+    phone: "9880870001",
+  },
+];
+export const photos = [
+  "Holding hands and showing the engagement ring",
+  "Together under the tree",
+  "Embracing at the hillside lookout",
+  "Seated together in prayer",
+  "Sharing a sweet on the steps",
+  "By the waterfalls",
+  "A garden embrace",
+  "Among the tea gardens",
+  "An evening with a bouquet of roses",
+  "Looking at each other on the steps",
+].map((alt, i) => {
+  const path = `./couple/${String(i + 1).padStart(2, "0")}`;
+  return { alt, desktop: path + ".webp", mobile: path + "-mobile.webp" };
+});
+export const shades: Record<string, string> = {
+  "Forest Green": "#204932",
+  Emerald: "#007651",
+  Sage: "#a9bd94",
+  Olive: "#777538",
+  "Antique Gold": "#b28e4c",
+  Cyan: "#21cbe1",
+  Aqua: "#87e2de",
+  "Powder Blue": "#bfdcf0",
+  "Sky Blue": "#77bfe4",
+  Turquoise: "#15a69d",
+  Magenta: "#af166d",
+  Fuchsia: "#ee409f",
+  "Royal Blue": "#2345ad",
+  Purple: "#692782",
+  "Metallic Accents": "#c4aa83",
+  "Haldi Yellow": "#ffc620",
+  Mustard: "#cf950c",
+  Marigold: "#fa9823",
+  "Sunshine Yellow": "#ffe040",
+  Saffron: "#ed731a",
+  "Soft Gold": "#e5c47a",
+  "Traditional Red": "#b8232a",
+  Green: "#367646",
+  Gold: "#c19d51",
+  Ivory: "#fff6dc",
+  Burgundy: "#761835",
+  Wine: "#591a29",
+  Blue: "#184ba0",
+  "Light Blue": "#92daeb",
+  Pink: "#d32983",
+  Yellow: "#ffbb11",
+  Red: "#a42b33",
+  Metallics: "#c6a067",
+};
+export const families: Record<string, string[]> = {
+  Green: ["Green", "Forest Green", "Emerald", "Sage", "Olive"],
+  "Light Blue": ["Cyan", "Aqua", "Powder Blue", "Sky Blue", "Turquoise"],
+  "Royal Blue": ["Royal Blue", "Blue"],
+  Purple: ["Purple"],
+  Pink: ["Magenta", "Fuchsia"],
+  Yellow: ["Haldi Yellow", "Mustard", "Marigold", "Sunshine Yellow", "Saffron"],
+  Red: ["Traditional Red", "Burgundy", "Wine"],
+  Metallics: ["Gold", "Antique Gold", "Metallic Accents", "Soft Gold"],
+  Ivory: ["Ivory"],
+};
+export const events = [
+  {
+    name: "Milan",
+    title: "The Sacred Welcome",
+    time: "3:30 PM",
+    description:
+      "Milan means coming together. We’ll begin the afternoon by introducing our families, sharing stories and seeking our elders’ blessings.",
+    palette: ["Forest Green", "Emerald", "Sage", "Olive", "Antique Gold"],
+    women: "Green saree or traditional green attire",
+    men: "Any green traditional outfit",
+    tips: [
+      "Try silk, an embroidered saree or an Anarkali with traditional jewellery.",
+      "Pair an emerald kurta with a tonal scarf or choose an olive Nehru jacket.",
+    ],
+    note: "Welcome the celebrations in timeless shades of green.",
+    ink: "#244d36",
+    paper: "#eef0e5",
+    preview: "./images/photo-8.webp",
+  },
+  {
+    name: "Rangotsav",
+    kind: "Carnival",
+    title: "A Carnival of Colours",
+    time: "5:00 PM",
+    description:
+      "Rangotsav is our wedding carnival. Join a game, meet someone from the other side of the family and enjoy the music as the sun goes down.",
+    palette: ["Cyan", "Aqua", "Powder Blue", "Sky Blue", "Turquoise"],
+    women: "Cyan or light blue traditional attire",
+    men: "Cyan or light blue traditional attire",
+    tips: [
+      "A floaty saree, embroidered lehenga, Anarkali or sharara leaves room for games.",
+      "Try a pastel kurta set, Nehru jacket or a light Indo-Western layer.",
+    ],
+    note: "Let the colours come alive. Celebrate in shades of blue.",
+    ink: "#155764",
+    paper: "#e7f3f5",
+    preview: "./images/photo-9.webp",
+  },
+  {
+    name: "Sur-Sandhya",
+    kind: "Sangeet",
+    title: "An Evening of Melodies",
+    time: "8:00 PM",
+    description:
+      "Sur-Sandhya is our sangeet, an evening of music and dance. Cheer on our families as they perform, then join us on the dance floor.",
+    palette: ["Magenta", "Fuchsia", "Royal Blue", "Purple", "Emerald", "Metallic Accents"],
+    women: "Bright, shimmering lehenga or festive ensemble",
+    men: "Any bright-coloured festive outfit",
+    tips: [
+      "Pick a favourite bright shade with sequins, embroidery or mirrorwork.",
+      "Wear a colourful kurta, embroidered jacket or Indo-Western set. Any bright shade works.",
+    ],
+    note: "Bring your brightest colours and let the evening sparkle.",
+    ink: "#ffe7c4",
+    paper: "#391d34",
+    preview: "./images/photo-10.webp",
+  },
+  {
+    name: "Haridra Utsav",
+    title: "The Golden Glow",
+    time: "10:00 PM",
+    description:
+      "We’ll close the evening with our haldi. Our loved ones will dab turmeric paste on us as a blessing for the life we’re about to share.",
+    palette: ["Haldi Yellow", "Mustard", "Marigold", "Sunshine Yellow", "Saffron", "Soft Gold"],
+    women: "Any yellow-based traditional outfit",
+    men: "Any yellow-based traditional outfit",
+    tips: [
+      "Add fresh flowers to a yellow saree, lehenga, Anarkali or suit.",
+      "Try a saffron kurta or a mustard Nehru jacket over yellow.",
+    ],
+    note: "Shine in shades of sunshine, marigold and gold.",
+    ink: "#814308",
+    paper: "#fff1cb",
+    preview: "./images/photo-11.webp",
+  },
+  {
+    name: "Saptapadi",
+    title: "Seven Sacred Promises",
+    time: "7:15 AM",
+    description:
+      "Saptapadi means seven steps. As we take them together, we promise to speak with kindness, listen with patience and care for one another every day.",
+    palette: ["Traditional Red", "Green", "Saffron", "Gold", "Ivory"],
+    women: "Traditional Maharashtrian Nauvari saree",
+    men: "Any Maharashtrian outfit in any colour",
+    tips: [
+      "Pair the nine-yard drape with green glass bangles, a nath and a thushi necklace.",
+      "Try a dhotar with a sadra, a silk kurta and pyjama, or a bandi with an uparna. A pheta is optional. Colours are suggestions only.",
+    ],
+    note: "Join us for our morning vows in the traditional dress of our families.",
+    ink: "#863620",
+    paper: "#fbf3e7",
+    preview: "./images/photo-5.webp",
+  },
+  {
+    name: "Bandhan",
+    title: "A Lifetime of Togetherness",
+    time: "11:15 AM",
+    description:
+      "Bandhan means a bond. After our vows, join us for a late-morning celebration of our marriage and the new ties between our families.",
+    palette: ["Burgundy", "Wine", "Royal Blue", "Emerald", "Gold", "Ivory"],
+    women: "Saree or lehenga in any colour",
+    men: "Any royal traditional outfit",
+    tips: [
+      "Wear Banarasi silk or an embroidered lehenga with festive jewellery.",
+      "Choose a sherwani, regal kurta, bandhgala or Indo-Western ensemble in any colour.",
+    ],
+    note: "Dress in your finest traditional attire as we celebrate a lifetime of togetherness.",
+    ink: "#ffe2af",
+    paper: "#54212e",
+    preview: "./looks/rings.webp",
+  },
+].map((e, i) => ({ ...e, id: `event-${i + 1}`, number: `0${i + 1}`, date: dates[i < 4 ? 0 : 1] }));
+export const faq = [
+  [
+    "Do I need to follow the specified colour theme?",
+    "We’d love to see the colours of each celebration come together. A shade you already own in the same colour family is wonderful. Your company matters much more than a perfect match.",
+  ],
+  [
+    "Is traditional attire mandatory?",
+    "We’d love to see you in traditional Indian attire, especially for Saptapadi. If these styles are new to you, a simple kurta set is a comfortable place to start.",
+  ],
+  [
+    "Can I wear an alternative outfit in the same colour family?",
+    "Of course. A sage green suit works just as well as an emerald saree for Milan, for example. Choose the shade and silhouette that feel most like you.",
+  ],
+  [
+    "What should I wear for Saptapadi?",
+    "We invite women to wear a nine-yard Nauvari saree with green bangles. Men are welcome in any Maharashtrian outfit, in any colour. The colours shown are just suggestions.",
+  ],
+  [
+    "Do I need a new outfit for every celebration?",
+    "Not at all. We’d love to see you in a favourite outfit. A different dupatta, jacket or piece of jewellery can give it a fresh look for the next celebration.",
+  ],
+];

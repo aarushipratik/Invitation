@@ -1,0 +1,10 @@
+{
+  "description": "A premium, mobile-friendly Jain wedding invitation for sharing celebration details, event schedules, venue directions, photo memories, and RSVP with guests.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
