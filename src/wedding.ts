@@ -13,7 +13,7 @@ export const family = [
   {
     side: "Groom’s",
     role: "Groom",
-    name: wedding.groom,
+    name: `CA ${wedding.groom}`,
     father: "Pramod Shripannavar",
     mother: "Priya Shripannanvar",
     phone: "9620375698",
