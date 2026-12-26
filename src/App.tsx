@@ -13,8 +13,6 @@ import {
   ArrowDown,
   ArrowUpRight,
   Phone,
-  ChevronLeft,
-  ChevronRight,
   Plus,
   Minus,
   ArrowUp,
@@ -265,6 +263,11 @@ function Hero() {
   const [index, set] = useState(0);
   const start = useRef(0);
   const move = (step: number) => set((index + step + photos.length) % photos.length);
+  useEffect(() => {
+    const timer = window.setTimeout(() => set((index + 1) % photos.length), 3000);
+    return () => window.clearTimeout(timer);
+  }, [index]);
+
   return (
     <section id="home">
       <div
@@ -287,16 +290,10 @@ function Hero() {
         ))}
         {photos.length > 1 && (
           <div className="controls">
-            <button aria-label="Previous photograph" onClick={() => move(-1)}>
-              <ChevronLeft />
-            </button>
-            <span aria-live="polite">
+            <span>
               {String(index + 1).padStart(2, "0")} — {photos.length}
               <progress value={index + 1} max={photos.length} />
             </span>
-            <button aria-label="Next photograph" onClick={() => move(1)}>
-              <ChevronRight />
-            </button>
           </div>
         )}
       </div>

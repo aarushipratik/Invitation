@@ -530,14 +530,7 @@ nav a:is(:hover, :focus-visible) span,
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 18px;
   z-index: 1;
-}
-.controls button {
-  border-radius: 100%;
-  padding: 11px;
-  background: #24150f77;
-  border: 1px solid #fae7bb;
 }
 .controls span {
   font-size: 13px;
